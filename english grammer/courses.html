@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — English Grammar Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>English Grammar Learning Hub</a>
+      <nav>
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="courses.html">Courses</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="exercises.html">Exercises</a>
+          <a href="resources.html">Resources</a>
+          <!-- <a href="about.html">About</a> -->
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">Explore Courses</h1>
+      <div class="grid cards-3">
+        <article class="card">
+          <img class="card-img" src="assets/beginner.jpg" alt="Beginner course" onerror="this.src='https://images.unsplash.com/photo-1529078155058-5d716f45d604?q=80&w=1200&auto=format&fit=crop'" />
+          <h3>Beginner Grammar</h3>
+          <p class="muted">Start with basics: parts of speech, simple tenses, sentence structure.</p>
+          <button class="btn primary" data-modal-target="#modal-beginner">Learn More</button>
+        </article>
+        <article class="card">
+          <img class="card-img" src="assets/intermediate.jpg" alt="Intermediate course" onerror="this.src='https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop'" />
+          <h3>Intermediate Grammar</h3>
+          <p class="muted">Build fluency: perfect tenses, modals, conditionals, reported speech.</p>
+          <button class="btn primary" data-modal-target="#modal-intermediate">Learn More</button>
+        </article>
+        <article class="card">
+          <img class="card-img" src="assets/advanced.jpg" alt="Advanced course" onerror="this.src='https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?q=80&w=1200&auto=format&fit=crop'" />
+          <h3>Advanced Grammar</h3>
+          <p class="muted">Mastery: complex structures, voice, style, and academic writing.</p>
+          <button class="btn primary" data-modal-target="#modal-advanced">Learn More</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-overlay" class="modal-overlay"></div>
+  <section class="modal" id="modal-beginner" aria-hidden="true">
+    <div class="modal-card">
+      <h3>Beginner Grammar</h3>
+      <p class="muted">Kickstart your journey: nouns, verbs, adjectives, adverbs, prepositions, basic tenses.</p>
+      <div class="modal-actions">
+        <a href="lessons.html" class="btn">Go to Lessons</a>
+        <button class="btn primary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="modal-intermediate" aria-hidden="true">
+    <div class="modal-card">
+      <h3>Intermediate Grammar</h3>
+      <p class="muted">Enhance accuracy: perfect aspects, passive voice, conditionals, relative clauses.</p>
+      <div class="modal-actions">
+        <a href="lessons.html" class="btn">Go to Lessons</a>
+        <button class="btn primary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </section>
+  <section class="modal" id="modal-advanced" aria-hidden="true">
+    <div class="modal-card">
+      <h3>Advanced Grammar</h3>
+      <p class="muted">Polish your style: inversion, emphasis, hedging, cohesion, and academic tone.</p>
+      <div class="modal-actions">
+        <a href="lessons.html" class="btn">Go to Lessons</a>
+        <button class="btn primary" data-close-modal>Close</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="color:#e2e8f0"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>EGL Hub</div>
+        <p class="muted">Choose your learning path and start today.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="resources.html">Resources</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <p>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> English Grammar Learning Hub</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/script.js"></script>
+  <style>
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.35); opacity: 0; pointer-events: none; transition: opacity 200ms ease; }
+    .modal-overlay.open { opacity: 1; pointer-events: auto; }
+    .modal { position: fixed; inset: 0; display: grid; place-items: center; opacity: 0; pointer-events: none; transition: opacity 200ms ease; }
+    .modal.open { opacity: 1; pointer-events: auto; }
+    .modal .modal-card { width: min(560px, 92vw); background: #fff; border-radius: 14px; padding: 18px; box-shadow: 0 20px 48px rgba(15,23,42,0.25); }
+    .modal .modal-actions { display:flex; justify-content: flex-end; gap: 10px; margin-top: 8px; }
+  </style>
+</body>
+</html>
+
+

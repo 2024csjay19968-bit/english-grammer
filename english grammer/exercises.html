@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercises — English Grammar Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>English Grammar Learning Hub</a>
+      <nav>
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="lessons.html">Lessons</a>
+          <a class="active" href="exercises.html">Exercises</a>
+          <a href="resources.html">Resources</a>
+          <!-- <a href="about.html">About</a> -->
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">Practice Exercises</h1>
+      <div class="quiz" id="quiz">
+        <div class="question" data-type="mc" data-answer="present simple">
+          <p><strong>Q1.</strong> Identify the tense: "She walks to school every day."</p>
+          <label><input type="radio" name="q1" value="present simple"> Present Simple</label><br />
+          <label><input type="radio" name="q1" value="present continuous"> Present Continuous</label><br />
+          <label><input type="radio" name="q1" value="past simple"> Past Simple</label>
+        </div>
+
+        <div class="question" data-type="fill" data-answer="were">
+          <p><strong>Q2.</strong> Fill the blank: "They ___ invited to the party." (be, past plural)</p>
+          <input type="text" placeholder="Your answer" />
+        </div>
+
+        <div class="question" data-type="mc" data-answer="passive">
+          <p><strong>Q3.</strong> Voice of the sentence: "The letter was written by John."</p>
+          <label><input type="radio" name="q3" value="active"> Active</label><br />
+          <label><input type="radio" name="q3" value="passive"> Passive</label>
+        </div>
+
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button id="check-answers" class="btn primary">Check Answers</button>
+          <button id="surprise-btn" class="btn">Surprise Question</button>
+          <p class="score">Score: <span id="score">0 / 0</span></p>
+        </div>
+        <div id="surprise" class="card" style="margin-top:10px; display:none;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="color:#e2e8f0"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>EGL Hub</div>
+        <p class="muted">Practice makes progress. Check your answers instantly.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="lessons.html">Lessons</a></p>
+        <p><a href="resources.html">Resources</a></p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <p>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> English Grammar Learning Hub</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/script.js"></script>
+  <script>
+    // Randomize question order and add surprise question pool
+    (function(){
+      const quiz = document.getElementById('quiz');
+      if (!quiz) return;
+      const questions = Array.from(quiz.querySelectorAll('.question'));
+      const shuffled = questions.sort(() => Math.random() - 0.5);
+      shuffled.forEach(q => quiz.insertBefore(q, quiz.firstChild));
+
+      const surprisePool = [
+        { type:'fill', prompt:'Fill: "Had I known, I ___ (act) differently."', answer:'would have acted' },
+        { type:'mc', prompt:'Choose the correct: "The reports ___ by noon."', options:['will finish','will be finished','are finishing'], answer:'will be finished' },
+        { type:'fill', prompt:'Indirect speech: He said, "I am busy." → He said he ___ busy.', answer:'was' },
+      ];
+      const surpriseBtn = document.getElementById('surprise-btn');
+      const surpriseBox = document.getElementById('surprise');
+      if (surpriseBtn && surpriseBox) {
+        surpriseBtn.addEventListener('click', () => {
+          const item = surprisePool[Math.floor(Math.random()*surprisePool.length)];
+          if (!item) return;
+          let html = '';
+          if (item.type === 'mc') {
+            html = `<div class="question" data-type="mc" data-answer="${item.answer}"><p><strong>Surprise.</strong> ${item.prompt}</p>` +
+                   item.options.map((op,i)=>`<label><input type="radio" name="surprise" value="${op}"> ${op}</label>`).join('<br/>') + '</div>';
+          } else {
+            html = `<div class="question" data-type="fill" data-answer="${item.answer}"><p><strong>Surprise.</strong> ${item.prompt}</p><input type="text" placeholder="Your answer" /></div>`;
+          }
+          surpriseBox.innerHTML = html;
+          surpriseBox.style.display = 'block';
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+
+

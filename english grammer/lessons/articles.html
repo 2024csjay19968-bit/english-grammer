@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articles — Lessons | EGL Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="../index.html"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>English Grammar Learning Hub</a>
+      <nav>
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="../courses.html">Courses</a>
+          <a class="active" href="../lessons.html">Lessons</a>
+          <a href="../exercises.html">Exercises</a>
+          <a href="../resources.html">Resources</a>
+          <!-- <a href="../about.html">About</a> -->
+          <a href="../portfolio.html">Portfolio</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">Articles: a, an, the</h1>
+      <p class="muted">Choose the correct article based on specificity and sound.</p>
+      <div class="card">
+        <h3>Indefinite Articles: a/an</h3>
+        <p>Use <em>a</em> before consonant sounds and <em>an</em> before vowel sounds.</p>
+        <p>Examples: a university; an hour; an honest person; a user.</p>
+      </div>
+      <div class="card" style="margin-top:12px;">
+        <h3>Definite Article: the</h3>
+        <p>Use <em>the</em> for specific/known items, unique entities, superlatives, and shared knowledge.</p>
+        <p>Examples: the sun, the first time, the teacher we met yesterday.</p>
+      </div>
+      <div class="card" style="margin-top:12px;">
+        <h3>Zero Article</h3>
+        <p>Use no article with plural and uncountable nouns when speaking generally.</p>
+        <p>Examples: Cats are friendly. Water is essential.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Practice</h2>
+      <div class="grid cards-3">
+        <article class="card"><strong>Choose:</strong> She is ___ engineer. → <em>an</em></article>
+        <article class="card"><strong>Choose:</strong> I visited ___ Taj Mahal. → <em>the</em></article>
+        <article class="card"><strong>Fill:</strong> ___ water is important. → <em>Zero article</em></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="color:#e2e8f0"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>EGL Hub</div>
+        <p class="muted">Choose articles with confidence.</p>
+      </div>
+      <div>
+        <h4>Next Steps</h4>
+        <p><a href="prepositions.html">Prepositions</a></p>
+        <p><a href="../lessons.html">All Lessons</a></p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <p>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> English Grammar Learning Hub</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
+
+

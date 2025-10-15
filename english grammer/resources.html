@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources — English Grammar Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>English Grammar Learning Hub</a>
+      <nav>
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="exercises.html">Exercises</a>
+          <a class="active" href="resources.html">Resources</a>
+          <!-- <a href="about.html">About</a> -->
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">Resources & Downloads</h1>
+      <div class="grid cards-3">
+        <article class="card">
+          <h3>Grammar Cheat Sheet (PDF)</h3>
+          <p class="muted">Quick rules and examples.</p>
+          <a class="btn" href="#" download>Download</a>
+        </article>
+        <article class="card">
+          <h3>Worksheet: Tenses Practice</h3>
+          <p class="muted">Practice across 12 tenses.</p>
+          <a class="btn" href="#" download>Download</a>
+        </article>
+        <article class="card">
+          <h3>Worksheet: Parts of Speech</h3>
+          <p class="muted">Identify and use correctly.</p>
+          <a class="btn" href="#" download>Download</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Useful Websites</h2>
+      <div class="grid cards-3">
+        <article class="card">
+          <h3>Oxford Learner's Dictionaries</h3>
+          <p class="muted">Definitions, examples, and pronunciation.</p>
+          <div style="aspect-ratio:16/9; overflow:hidden; border-radius:10px; border:1px solid #e5e7eb;">
+            <iframe src="https://www.oxfordlearnersdictionaries.com/" title="Oxford" style="width:100%; height:100%; border:0;"></iframe>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Cambridge Dictionary</h3>
+          <p class="muted">Grammar explanations and usage notes.</p>
+          <div style="aspect-ratio:16/9; overflow:hidden; border-radius:10px; border:1px solid #e5e7eb;">
+            <iframe src="https://dictionary.cambridge.org/" title="Cambridge" style="width:100%; height:100%; border:0;"></iframe>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Purdue OWL</h3>
+          <p class="muted">Academic writing and grammar resources.</p>
+          <div style="aspect-ratio:16/9; overflow:hidden; border-radius:10px; border:1px solid #e5e7eb;">
+            <iframe src="https://owl.purdue.edu/" title="Purdue OWL" style="width:100%; height:100%; border:0;"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="color:#e2e8f0"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>EGL Hub</div>
+        <p class="muted">Keep learning with curated resources and downloads.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="lessons.html">Lessons</a></p>
+        <p><a href="exercises.html">Exercises</a></p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <p>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> English Grammar Learning Hub</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+

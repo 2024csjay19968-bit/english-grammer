@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — English Grammar Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>English Grammar Learning Hub</a>
+      <nav>
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="courses.html">Courses</a>
+          <a href="lessons.html">Lessons</a>
+          <a href="exercises.html">Exercises</a>
+          <a href="resources.html">Resources</a>
+          <!-- <a href="about.html">About</a> -->
+          <a href="portfolio.html">Portfolio</a>
+          <a class="active" href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1 class="section-title">Get in Touch</h1>
+      <div class="grid" style="grid-template-columns: 1.1fr 0.9fr; gap: 20px; align-items: start;">
+        <form id="contact-form" class="card" action="php/contact.php" method="post">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" style="margin:6px 0 14px; padding:10px; border-radius:10px; border:1px solid #e5e7eb; width:100%;" />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" style="margin:6px 0 14px; padding:10px; border-radius:10px; border:1px solid #e5e7eb; width:100%;" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can we help?" style="margin:6px 0 14px; padding:10px; border-radius:10px; border:1px solid #e5e7eb; width:100%;"></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p id="form-notice" class="muted" style="margin-top:10px"></p>
+        </form>
+        <div class="card" style="padding-bottom: 12px;">
+          <img src="assets/map.jpg" alt="Map" onerror="this.src='https://images.unsplash.com/photo-1502920917128-1aa500764ce7?q=80&w=1200&auto=format&fit=crop'" />
+          <p class="muted" style="margin:8px 0 0;">Email us at info@eglhub.example or use the form. We'll respond promptly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="color:#e2e8f0"><span class="logo"><i class="fa-solid fa-graduation-cap"></i></span>EGL Hub</div>
+        <p class="muted">We'd love to hear from you.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="resources.html">Resources</a></p>
+        <p><a href="about.html">About</a></p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <p>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" style="margin-left:8px"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> English Grammar Learning Hub</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
